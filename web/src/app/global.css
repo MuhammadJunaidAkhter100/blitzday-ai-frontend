@@ -1,0 +1,23 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+::-webkit-scrollbar {
+    width: 8px
+}
+::-webkit-scrollbar-track {
+    background: #1B1B1B
+}
+::-webkit-scrollbar-thumb {
+    background-color: #5D22FE;
+    border-radius: 20px;
+}
+body{
+    scrollbar-width: thin;
+    scrollbar-color: #5D22FE #1B1B1B;
+}
+.custom-toast-container{
+    font-size: 16px;
+    font-weight: 400;
+}

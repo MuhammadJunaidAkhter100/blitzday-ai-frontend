@@ -1,0 +1,38 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.3",
+    "@emotion/styled": "^11.11.0",
+    "@floating-ui/react-dom": "^2.1.1",
+    "@mui/icons-material": "^5.15.7",
+    "@mui/lab": "^5.0.0-alpha.169",
+    "@mui/material": "^5.15.7",
+    "antd": "^5.19.3",
+    "axios": "^1.6.8",
+    "next": "14.2.5",
+    "nextjs-toploader": "^1.6.12",
+    "node": "^20.11.1",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-hot-toast": "^2.4.1",
+    "react-player": "^2.14.1",
+    "react-scrollbars-custom": "^4.1.1",
+    "react-toastify": "^10.0.5"
+  },
+  "devDependencies": {
+    "@svgr/webpack": "^8.1.0",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5",
+    "url-loader": "^4.1.1"
+  }
+}
